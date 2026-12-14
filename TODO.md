@@ -34,14 +34,14 @@
 | Étudiant 2 : numéro étudiant | ETU004759|
 | Étudiant 2 : user Git |Andy_didi |
 | SGBD choisi (MySQL ou PostgreSQL) |SQL lite |
-| Lien du dépôt Git | |
+| Lien du dépôt Git | https://github.com/nirihasina/coop-moto|
 | Date de dernière mise à jour | |
 
 ## Avancement global
 
 | Partie | Progression (cases cochées / total) |
 |---|---|
-| 0. Préparation | / 6 |
+| 0. Préparation | 3/ 6 |
 | 1. Conception de la base | / 8 |
 | 2. Jeu de données de test | / 6 |
 | 3. Saisie des tournées | / 5 |
@@ -58,11 +58,11 @@
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
 | [ ] | Dépôt Git créé et partagé avec l'enseignant | | À faire | |
-| [ ] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | | À faire | |
-| [ ] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | | À faire | |
+| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée |ETU004829 | À fait | |
+| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) |ETU004829 | À fait | |
 | [ ] | Connexion à la base configurée et testée | | À faire | |
 | [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
-| [ ] | Lecture complète du sujet et liste des questions au besoin | | À faire | |
+| [x] | Lecture complète du sujet et liste des questions au besoin |ETU004829 | À fait | |
 
 ## 1. Conception de la base de données
 
