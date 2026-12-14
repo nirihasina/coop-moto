@@ -68,9 +68,9 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | | À faire | |
-| [ ] | Modèle conceptuel de données (MCD) dessiné | | À faire | |
-| [ ] | Modèle logique de données (MLD) rédigé | | À faire | |
+| [X] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) |ETU004759 | À faire | |
+| [X] | Modèle conceptuel de données (MCD) dessiné | | À faire |ETU004759 |
+| [X] | Modèle logique de données (MLD) rédigé |ETU004759 | À faire | |
 | [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
 | [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
 | [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
@@ -83,12 +83,12 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Script `insert_data.sql` créé | | À faire | |
-| [ ] | Au moins 4 motos et 4 livreurs | | À faire | |
-| [ ] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | | À faire | |
-| [ ] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | | À faire | |
-| [ ] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | | À faire | |
-| [ ] | Pannes insérées, dont une qui chevauche deux mois | | À faire | |
+| [x] | Script `insert_data.sql` créé |ETU004829 | À faire | |
+| [x] | Au moins 4 motos et 4 livreurs |ETU004829 | À faire | |
+| [x] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances |ETU004829 | À faire | |
+| [x] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour |ETU004829 | À faire | |
+| [x] | Cas particuliers présents : un livreur sur deux motos à deux jours différents |ETU004829 | À faire | |
+| [x] | Pannes insérées, dont une qui chevauche deux mois |ETU004829 | À faire | |
 
 ## 3. Saisie des tournées
 
