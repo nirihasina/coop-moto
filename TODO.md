@@ -1,15 +1,3 @@
-
-
-
-
-
-
-
-
-
-
-
-
 # TODO — TP Préparation Examen (Décembre 2026)
 
 **Coopérative de livraison à moto, Antananarivo** — PHP Flight MVC, MySQL ou PostgreSQL
@@ -27,29 +15,29 @@
 
 | Champ | Valeur |
 |---|---|
-| Étudiant 1 : nom, prénom |RAZAFIMAMPIANDRA |Niriihasina
-| Étudiant 1 : numéro étudiant |ETU004829 |
-| Étudiant 1 : user Git |Nirihasina |
-| Étudiant 2 : nom, prénom |RAZAFINDRALAMBO Andy Ambinintsoa |
-| Étudiant 2 : numéro étudiant | ETU004759|
-| Étudiant 2 : user Git |Andy_didi |
-| SGBD choisi (MySQL ou PostgreSQL) |SQL lite |
-| Lien du dépôt Git | https://github.com/nirihasina/coop-moto|
-| Date de dernière mise à jour | |
+| Étudiant 1 : nom, prénom | RAZAFIMAMPIANDRA Nirihasina |
+| Étudiant 1 : numéro étudiant | ETU004829 |
+| Étudiant 1 : user Git | nirihasina |
+| Étudiant 2 : nom, prénom | RAZAFINDRALAMBO Andy Ambinintsoa |
+| Étudiant 2 : numéro étudiant | ETU004759 |
+| Étudiant 2 : user Git | Andy_didy |
+| SGBD choisi (MySQL ou PostgreSQL) | SQLite  |
+| Lien du dépôt Git | https://github.com/nirihasina/coop-moto |
+| Date de dernière mise à jour | 14/12/2026 |
 
 ## Avancement global
 
 | Partie | Progression (cases cochées / total) |
 |---|---|
-| 0. Préparation | 3/ 6 |
-| 1. Conception de la base | / 8 |
-| 2. Jeu de données de test | / 6 |
-| 3. Saisie des tournées | / 5 |
-| 4. Requêtes : bénéfices et rentabilité | / 6 |
-| 5. Pannes et disponibilité | / 5 |
-| 6. Salaire des livreurs | / 7 |
-| 7. Application web (Flight MVC) | / 7 |
-| 8. Finalisation | / 5 |
+| 0. Préparation | 3 / 6 |
+| 1. Conception de la base | 8 / 8 |
+| 2. Jeu de données de test | 6 / 6 |
+| 3. Saisie des tournées | 0 / 5 |
+| 4. Requêtes : bénéfices et rentabilité | 0 / 7 |
+| 5. Pannes et disponibilité | 0 / 5 |
+| 6. Salaire des livreurs | 0 / 7 |
+| 7. Application web (Flight MVC) | 0 / 7 |
+| 8. Finalisation | 0 / 5 |
 
 ---
 
@@ -57,25 +45,25 @@
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [ ] | Dépôt Git créé et partagé avec l'enseignant | | À faire | |
-| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée |ETU004829 | À fait | |
-| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) |ETU004829 | À fait | |
-| [ ] | Connexion à la base configurée et testée | | À faire | |
+| [ ] | Dépôt Git créé et partagé avec l'enseignant | Nirihasina | En cours | Enseignant à ajouter |
+| [x] | Projet Flight MVC installé (`composer install`) et page d'accueil affichée | Nirihasina | Fait | |
+| [x] | Structure MVC en place (`controllers`, `models`, `views`, `config`) | Nirihasina | Fait | |
+| [ ] | Connexion à la base configurée et testée | Nirihasina | En cours | |
 | [ ] | Répartition des tâches entre les deux membres du binôme | | À faire | |
-| [x] | Lecture complète du sujet et liste des questions au besoin |ETU004829 | À fait | |
+| [x] | Lecture complète du sujet et liste des questions au besoin | Nirihasina | Fait | SQLite ou MySQL ? |
 
 ## 1. Conception de la base de données
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [X] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) |ETU004759 | À faire | |
-| [X] | Modèle conceptuel de données (MCD) dessiné | | À faire |ETU004759 |
-| [X] | Modèle logique de données (MLD) rédigé |ETU004759 | À faire | |
-| [ ] | Tables de référence : motos, livreurs, dépôts, zones de livraison | | À faire | |
-| [ ] | Distance en km définie par couple (dépôt de départ, zone de livraison) | | À faire | |
-| [ ] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | | À faire | |
-| [ ] | Table des pannes de moto (date de début, date de fin) | | À faire | |
-| [ ] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | | À faire | |
+| [x] | Règles de gestion listées (livreur change de moto d'un jour à l'autre, jamais en cours de tournée) | Andy | Fait | |
+| [x] | Modèle conceptuel de données (MCD) dessiné | Andy | Fait | |
+| [x] | Modèle logique de données (MLD) rédigé | Andy | Fait | |
+| [x] | Tables de référence : motos, livreurs, dépôts, zones de livraison | Nirihasina | Fait | |
+| [x] | Distance en km définie par couple (dépôt de départ, zone de livraison) | Nirihasina | Fait | |
+| [x] | Table des tournées : début, fin, recette, carburant, moto, livreur, dépôt, zone | Nirihasina | Fait | |
+| [x] | Table des pannes de moto (date de début, date de fin) | Nirihasina | Fait | |
+| [x] | Paramètres du salaire : versement minimum par moto, pourcentages 25 % et 8 % (historisés) | Nirihasina | Fait | |
 
 Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql` dans le dépôt.
 
@@ -83,12 +71,12 @@ Livrables de cette partie : schéma (image ou PDF) et script `create_tables.sql`
 
 | ✔ | Tâche | Qui | Statut | Remarque |
 |---|---|---|---|---|
-| [x] | Script `insert_data.sql` créé |ETU004829 | À faire | |
-| [x] | Au moins 4 motos et 4 livreurs |ETU004829 | À faire | |
-| [x] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances |ETU004829 | À faire | |
-| [x] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour |ETU004829 | À faire | |
-| [x] | Cas particuliers présents : un livreur sur deux motos à deux jours différents |ETU004829 | À faire | |
-| [x] | Pannes insérées, dont une qui chevauche deux mois |ETU004829 | À faire | |
+| [x] | Script `insert_data.sql` créé | Nirihasina | Fait | |
+| [x] | Au moins 4 motos et 4 livreurs | Nirihasina | Fait | |
+| [x] | Au moins 2 dépôts et 4 zones (ex : Analakely, Ivandry) avec distances | Nirihasina | Fait | |
+| [x] | Tournées réparties sur au moins 2 mois, avec plusieurs tournées par jour | Nirihasina | Fait | |
+| [x] | Cas particuliers présents : un livreur sur deux motos à deux jours différents | Nirihasina | Fait | |
+| [x] | Pannes insérées, dont une qui chevauche deux mois | Nirihasina | Fait | |
 
 ## 3. Saisie des tournées
 
@@ -162,12 +150,8 @@ Indice de conception : conserver l'historique des paramètres avec une date d'ap
 
 ---
 
-## Journal de bord 
+## Journal de bord
 
 | Date | Travail réalisé | Difficultés rencontrées | Prochaine étape |
 |---|---|---|---|
-| | | | |
-| | | | |
-| | | | |
-
-
+| 14/12/2026 | Installation, dépôt Git, conception, données de test | Composer absent, dépôt GitHub introuvable au premier push | Connexion à la base, saisie des tournées |
